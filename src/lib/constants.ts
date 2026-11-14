@@ -39,7 +39,7 @@ export const WORK_ITEMS: Record<Status, WorkItem[]> = {
     { name: "cecilia immergreen" },
     { name: "#jyartchi", link: "https://x.com/katkaffie" },
   ],
-  [Status.InProgress]: [{ name: "veilvet whitmore" }],
+  [Status.InProgress]: [],
   [Status.OnHold]: [],
 }
 
