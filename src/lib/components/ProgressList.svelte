@@ -1,4 +1,5 @@
 <script lang="ts">
+  // this page is deprecated.
   import { type WorkItem, Status } from "$lib/types"
   import WorkItemCard from "./WorkItemCard.svelte"
   import { ANNOUNCEMENTS } from "$lib/constants"

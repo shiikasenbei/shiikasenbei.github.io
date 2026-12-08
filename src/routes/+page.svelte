@@ -69,12 +69,12 @@
           </div>
         </div>
       </div>
-    {:else if tabState.currentTab === 1}
+      <!-- {:else if tabState.currentTab === 1}
       <div class="flex-col">
         <div class="pb-4">
           <ProgressList {things} />
         </div>
-      </div>
+      </div> -->
     {:else if tabState.currentTab === 2}
       <Gallery />
     {:else if tabState.currentTab === 3}

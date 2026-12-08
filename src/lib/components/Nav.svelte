@@ -29,13 +29,13 @@
 <div>
   <div class="hidden flex-row p-1 *:font-bold *:transition-colors md:flex">
     {@render about()}
-    {@render backlog()}
+    <!-- {@render backlog()} -->
     {@render gallery()}
     {@render faq()}
   </div>
   <div class="flex flex-row p-1 *:font-bold *:transition-colors md:hidden lg:hidden">
     {@render about()}
-    {@render backlog()}
+    <!-- {@render backlog()} -->
     {@render gallery()}
     {@render faq()}
   </div>
